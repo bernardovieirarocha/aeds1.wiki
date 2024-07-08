@@ -1,0 +1,1 @@
+Bem-vindo ao repositório Algoritmos e Estruturas de Dados I! Esta wiki serve como um guia abrangente para todos os materiais e soluções dos exercícios abordados no curso. Navegue pelas seções abaixo para encontrar o que você precisa.
