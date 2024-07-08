@@ -1,5 +1,3 @@
----
-
 ### 📬 Contato
 Para mais informações, dúvidas ou sugestões, entre em contato:
 - **Nome:** Bernardo Vieira Rocha
@@ -15,4 +13,3 @@ Este projeto está licenciado sob a [MIT License](https://opensource.org/license
 ### 🤝 Contribuições
 Contribuições são sempre bem-vindas! Se você encontrar algum problema ou tiver melhorias, por favor, abra um pull request ou issue.
 
----
